@@ -1,0 +1,8 @@
+trojan://humanity@127.0.0.1:40443?security=tls&sni=www.gossipglove.com&type=ws&host=www.gossipglove.com&path=%2Fassignment#SOSIranConnect+Rahgozar🇫🇷12654846
+trojan://humanity@127.0.0.1:40443?security=tls&sni=www.multiplydose.com&type=ws&host=www.multiplydose.com&path=%2Fassignment#SOSIranConnect+Rahgozar🇳🇱12667339
+trojan://humanity@127.0.0.1:40443?security=tls&sni=www.creationlong.org&type=ws&host=www.creationlong.org&path=%2Fassignment#SOSIranConnect+Rahgozar🇵🇱12692079
+trojan://humanity@127.0.0.1:40443?security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome&allowInsecure=1&type=ws&host=www.calmloud.com&path=%2Fassignment#SOSIranConnect+Rahgozar🇫🇷13729239
+trojan://humanity@127.0.0.1:40443?security=tls&sni=www.ignitelimit.com&type=ws&host=www.ignitelimit.com&path=%2Fassignment#SOSIranConnect+Rahgozar🇫🇷13693689
+trojan://humanity@127.0.0.1:40443?security=tls&sni=www.calmlunch.com&type=ws&host=www.calmlunch.com&path=%2Fassignment#SOSIranConnect+Rahgozar🇫🇷12424323
+vless://fe5a22e1-961f-4b4e-b1ae-2a0415ebd777@127.0.0.1:40443?encryption=none&security=tls&sni=www.livecut.sbs&fp=edge&type=ws&host=www.livecut.sbs&path=%2Fvideo#SOSIranConnect+Rahgozar🇭🇰13648218
+vless://3264ccbe-dbc5-4d14-8dbe-1c62041cc43f@127.0.0.1:40443?encryption=none&security=tls&sni=sk-hk1.feimavip.sbs&fp=ios&type=ws&host=sk-hk1.feimavip.sbs&path=%2Fhk%2F1#SOSIranConnect+Rahgozar🇭🇰13742674
